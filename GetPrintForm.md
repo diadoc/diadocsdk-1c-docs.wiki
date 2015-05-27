@@ -1,5 +1,5 @@
 ﻿
-Метод объекта [Document](Document)
+Метод объекта [Document](Документы)
 
 ###Синтаксис
 GetPrintForm(\<FileName\>, \<Timeout\>)
