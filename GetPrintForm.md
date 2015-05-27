@@ -1,5 +1,5 @@
 ﻿
-Метод объекта [Document](1S_GetPrintForm_Desc)
+Метод объекта [Document](Document)
 
 ###Синтаксис
 GetPrintForm(\<FileName\>, \<Timeout\>)
